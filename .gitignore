@@ -1,0 +1,29 @@
+# Original evidence and working copies
+Evidence/
+Working/
+
+# Forensic images and archives
+*.mem
+*.raw
+*.dmp
+*.dd
+*.img
+*.E01
+*.vmdk
+*.zip
+*.tar
+*.gz
+
+# Potentially malicious artifacts
+*.exe
+*.dll
+*.vbs
+*.docm
+
+# Tools and environments
+volatility3/
+.venv/
+__pycache__/
+
+# Temporary files
+*.tmp
