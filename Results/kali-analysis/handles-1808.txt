@@ -1,0 +1,95 @@
+Volatility 3 Framework 2.28.3
+
+PID	Process	Offset	HandleValue	Type	GrantedAccess	Name
+
+1808	rfhyMVOQxfc.ex	0x918c28d0	0x4	Directory	0x3	KnownDlls
+1808	rfhyMVOQxfc.ex	0x84aaea88	0x8	File	0x100020	\Device\HarddiskVolume2\Users\johnoc\Documents
+1808	rfhyMVOQxfc.ex	0xa0913be8	0xc	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\CONTROL\NLS\SORTING\VERSIONS
+1808	rfhyMVOQxfc.ex	0x84f81aa0	0x10	Mutant	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x86ba2f00	0x14	ALPC Port	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x98d3cb90	0x18	Key	0x20019	MACHINE
+1808	rfhyMVOQxfc.ex	0x868b5458	0x1c	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0xbf91c4c0	0x20	Key	0x1	MACHINE\SYSTEM\CONTROLSET001\CONTROL\SESSION MANAGER
+1808	rfhyMVOQxfc.ex	0x84b9a940	0x24	Thread	0x1fffff	Tid 1356 Pid 1808
+1808	rfhyMVOQxfc.ex	0x84a6bb00	0x28	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0xa09e48f8	0x2c	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\WINSOCK2\PARAMETERS\PROTOCOL_CATALOG9
+1808	rfhyMVOQxfc.ex	0x86dffca0	0x30	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0xbac299d8	0x34	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\WINSOCK2\PARAMETERS\NAMESPACE_CATALOG5
+1808	rfhyMVOQxfc.ex	0x86ca9258	0x38	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84935eb0	0x3c	Event	0x21f0003	-
+1808	rfhyMVOQxfc.ex	0x8688eca0	0x40	WindowStation	0xf037f	WinSta0
+1808	rfhyMVOQxfc.ex	0x868d8cb0	0x44	Desktop	0xf01ff	Default
+1808	rfhyMVOQxfc.ex	0x8688eca0	0x48	WindowStation	0xf037f	WinSta0
+1808	rfhyMVOQxfc.ex	0x86d93748	0x4c	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84b40158	0x50	File	0x16019f	\Device\Afd\Endpoint
+1808	rfhyMVOQxfc.ex	0x84d7bc48	0x54	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84bc4150	0x58	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84a58970	0x5c	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x85c063b8	0x60	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84bc4940	0x64	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84bbda50	0x68	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84b32f38	0x6c	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x86d7a030	0x70	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84aadae8	0x74	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x9a7e3160	0x78	Directory	0xf	BaseNamedObjects
+1808	rfhyMVOQxfc.ex	0x84b9a940	0x7c	Thread	0x3	Tid 1356 Pid 1808
+1808	rfhyMVOQxfc.ex	0x84aea5a8	0x80	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x86e25230	0x84	Mutant	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x84adc1f0	0x88	Mutant	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0xaa235830	0x8c	Token	0xf01ff	-
+1808	rfhyMVOQxfc.ex	0x849389b8	0x90	Mutant	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x84b41d88	0x94	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84cba210	0x98	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84f526b8	0x9c	Mutant	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x84cba6e8	0xa0	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x85c69030	0xa4	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x86acb030	0xa8	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84e7a7f8	0xac	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x868b2030	0xb0	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84a463a0	0xb4	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84ee8698	0xb8	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x85d93af0	0xbc	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0xaa235830	0xc0	Token	0x8	-
+1808	rfhyMVOQxfc.ex	0x85ff5d70	0xc8	ALPC Port	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0xabdfed00	0xcc	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x86e665f0	0xd0	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x86e31a80	0xd4	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84af63b0	0xd8	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84ec4270	0xdc	File	0x100001	\Device\KsecDD
+1808	rfhyMVOQxfc.ex	0xbf8fcb48	0xe0	Key	0x20019	USER
+1808	rfhyMVOQxfc.ex	0x98db2070	0xe8	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\CONTROL\NETWORKPROVIDER\HWORDER
+1808	rfhyMVOQxfc.ex	0x84a88098	0xec	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x849cf578	0xf0	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x85d5f098	0xf4	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x849ac098	0xf8	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84a55dc8	0xfc	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84b25c20	0x100	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84b5fd70	0x104	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x868b7690	0x108	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84af75e8	0x10c	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x86d48b98	0x110	Event	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84d40580	0x114	ALPC Port	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x84bf8680	0x118	IoCompletion	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x85216558	0x11c	TpWorkerFactory	0xf00ff	-
+1808	rfhyMVOQxfc.ex	0xa0940d00	0x120	KeyedEvent	0xf0003	-
+1808	rfhyMVOQxfc.ex	0x849f6840	0x124	Timer	0x100002	-
+1808	rfhyMVOQxfc.ex	0x84c01030	0x128	Timer	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x84aac030	0x12c	Thread	0x1fffff	Tid 1832 Pid 1808
+1808	rfhyMVOQxfc.ex	0x84aac030	0x130	Thread	0x1fffff	Tid 1832 Pid 1808
+1808	rfhyMVOQxfc.ex	0x849e6158	0x134	IoCompletion	0x1f0003	-
+1808	rfhyMVOQxfc.ex	0x849a2328	0x138	TpWorkerFactory	0xf00ff	-
+1808	rfhyMVOQxfc.ex	0x85cc34e8	0x13c	Timer	0x100002	-
+1808	rfhyMVOQxfc.ex	0x84a76af8	0x148	File	0x12019f	\Device\NamedPipe\wkssvc
+1808	rfhyMVOQxfc.ex	0x84ae2df0	0x14c	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x868d4160	0x150	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x86877468	0x154	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84c4aa60	0x158	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x86e676b8	0x15c	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x86e3d178	0x160	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84c47f20	0x164	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84b22bd8	0x168	Semaphore	0x100003	-
+1808	rfhyMVOQxfc.ex	0x84a02e88	0x16c	File	0x100080	\Device\Nsi
+1808	rfhyMVOQxfc.ex	0x84af3238	0x170	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84e82508	0x174	ALPC Port	0x1f0001	-
+1808	rfhyMVOQxfc.ex	0x84947fd0	0x178	EtwRegistration	0x804	-
+1808	rfhyMVOQxfc.ex	0x84d2bb10	0x180	ALPC Port	0x1f0001	-

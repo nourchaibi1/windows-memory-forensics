@@ -1,0 +1,7 @@
+0x1b1fed68	䒀뾐sers\johnoc\AppData\Roaming\Microsoft\Windows\Recent\invoice.lnk
+0x4cd8fd68	䒀뾐sers\johnoc\AppData\Roaming\Microsoft\Windows\Recent\invoice.lnk
+0x7ce10d70	\Users\johnoc\Downloads\invoice\invoice.docm
+0x7d122ba8	\Users\johnoc\AppData\Roaming\Microsoft\Word\AutoRecovery save of invoice.asd
+0x7d2ccf10	\Users\johnoc\Downloads\invoice\invoice.docm
+0x7f1526d0	\Users\johnoc\AppData\Local\Temp\rad41020.tmp\rfhyMVOQxfc.exe
+0x7f38fb58	\Users\johnoc\AppData\Local\Temp\rad5163B.tmp.exe

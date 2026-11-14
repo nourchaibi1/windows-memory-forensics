@@ -1,0 +1,166 @@
+Volatility 3 Framework 2.28.3
+
+Offset(Virtual)	Name	PID	pslist	psscan	thrdscan	csrss	Exit Time
+
+0x86c4ca08	svchost.exe	2896	True	False	True	True	
+0x84ad3a08	cmd.exe	2204	True	False	False	False	2019-07-31 12:58:21+00:00
+0x7d04ca08	svchost.exe	2896	False	True	False	False	
+0x7f2d3a08	cmd.exe	2204	False	True	False	False	2019-07-31 12:58:21+00:00
+0x7ef58030	cmd.exe	2192	False	True	False	False	2019-07-31 13:13:57+00:00
+0x87002020	smss.exe	272	True	False	True	False	
+0x7cc02020	smss.exe	272	False	True	False	False	
+0x7d1cbd40	whoami.exe	2072	False	True	False	False	2019-07-31 13:39:28+00:00
+0x7f1c3d40	rfhyMVOQxfc.ex	1808	False	True	False	False	
+0x84957030	notepad.exe	2592	True	False	True	False	2019-07-31 13:39:29+00:00
+0x84f58030	cmd.exe	2192	True	False	False	False	2019-07-31 13:13:57+00:00
+0x867f7030	wininit.exe	412	True	False	True	True	
+0x8673f030	csrss.exe	360	True	False	True	False	
+0x86a33030	vmacthlp.exe	696	True	False	True	True	
+0x85c4e030	svchost.exe	728	True	False	True	True	
+0x86a46030	svchost.exe	780	True	False	True	True	
+0x86ca4030	TPAutoConnSvc.	2012	True	False	True	True	
+0x868b8030	dwm.exe	1176	True	False	True	True	
+0x867f3030	explorer.exe	588	True	False	True	True	
+0x86c20640	vmtoolsd.exe	1596	True	False	True	True	
+0x7d020640	vmtoolsd.exe	1596	False	True	False	False	
+0x84f30648	whoami.exe	596	True	False	False	False	2019-07-31 13:39:52+00:00
+0x7ef30648	whoami.exe	596	False	True	False	False	2019-07-31 13:39:52+00:00
+0x7f35ec48	dllhost.exe	628	False	True	False	False	2019-07-31 13:40:16+00:00
+0x84b5ec48	dllhost.exe	628	False	False	True	False	2019-07-31 13:40:16+00:00
+0x7ee07030	net.exe	3876	False	True	False	False	2019-07-31 12:51:35+00:00
+0x84d14a58	chrome.exe	2288	False	False	True	False	2019-07-31 12:44:26+00:00
+0x7f58a660	bVwHCYX.exe	2708	False	True	False	False	2019-07-31 13:45:02+00:00
+0x8498a660	bVwHCYX.exe	2708	False	False	True	False	2019-07-31 13:45:02+00:00
+0x86c83030	whoami.exe	2924	True	False	False	False	2019-07-31 13:38:22+00:00
+0x7c32b030	reg.exe	1256	False	True	False	False	2019-07-31 12:52:28+00:00
+0x84e07030	net.exe	3876	True	False	True	False	2019-07-31 12:51:35+00:00
+0x87b2b030	reg.exe	1256	True	False	False	False	2019-07-31 12:52:28+00:00
+0x7d083030	whoami.exe	2924	False	True	False	False	2019-07-31 13:38:22+00:00
+0x7d1ab030	RGoEsDNcZhEnl.	1876	False	True	False	False	2019-07-31 13:45:03+00:00
+0x7d233030	vmacthlp.exe	696	False	True	False	False	
+0x7d73f030	csrss.exe	360	False	True	False	False	
+0x7d7f3030	explorer.exe	588	False	True	False	False	
+0x7d7f7030	wininit.exe	412	False	True	False	False	
+0x84be8c78	chrome.exe	1780	False	False	True	False	2019-07-31 12:44:26+00:00
+0xa75ffa80	SearchIndexer.	3012	True	False	True	True	
+0x84a49a80	taskhost.exe	1644	True	False	True	True	
+0xf124a80	SearchIndexer.	3012	False	True	False	False	
+0x7f249a80	taskhost.exe	1644	False	True	False	False	
+0x86e61c88	cmd.exe	3860	True	False	False	False	2019-07-31 13:22:18+00:00
+0x7ce61c88	cmd.exe	3860	False	True	False	False	2019-07-31 13:22:18+00:00
+0x7d7f55f8	csrss.exe	420	False	True	False	False	
+0x84ba8890	TPAutoConnect.	1984	True	False	True	True	
+0x84e6fa90	cmd.exe	1896	True	False	True	False	2019-07-31 13:01:09+00:00
+0x7ee6fa90	cmd.exe	1896	False	True	False	False	2019-07-31 13:01:09+00:00
+0x7f3a8890	TPAutoConnect.	1984	False	True	False	False	
+0x86bca4a0	svchost.exe	1488	True	False	True	True	
+0x7d3ca4a0	svchost.exe	1488	False	True	False	False	
+0x7f084d40	NETSTAT.EXE	1716	False	True	False	False	2019-07-31 12:51:27+00:00
+0x7f1bcd40	reg.exe	3300	False	True	False	False	2019-07-31 12:52:35+00:00
+0x7f564d40	wmpnetwk.exe	2408	False	True	False	False	
+0x8684a6c0	services.exe	512	True	False	True	True	
+0x7d44a6c0	services.exe	512	False	True	False	False	
+0x84bae6c8	conhost.exe	2312	True	False	True	True	
+0x7f3ae6c8	conhost.exe	2312	False	True	False	False	
+0x7f3af6c8	conhost.exe	2312	False	True	False	False	
+0x86b754d0	svchost.exe	1384	True	False	True	True	
+0x86e1dcd0	whoami.exe	3972	True	False	False	False	2019-07-31 13:40:10+00:00
+0x7ce1dcd0	whoami.exe	3972	False	True	False	False	2019-07-31 13:40:10+00:00
+0x7d3754d0	svchost.exe	1384	False	True	False	False	
+0x7f5b25f0	cmd.exe	2284	False	True	False	False	2019-07-31 12:51:27+00:00
+0x86dab030	RGoEsDNcZhEnl.	1876	False	False	True	False	2019-07-31 13:45:03+00:00
+0x848338e8	System	4	True	False	True	False	
+0x7f4338e8	System	4	False	True	False	False	
+0x84b8c030	cmd.exe	3268	False	False	True	False	2019-07-31 13:45:02+00:00
+0x8617b2f0	reg.exe	1892	True	False	False	False	2019-07-31 12:52:24+00:00
+0x7dd7b2f0	reg.exe	1892	False	True	False	False	2019-07-31 12:52:24+00:00
+0x84948030	OUTLOOK.EXE	3476	True	False	True	True	
+0x86ca8030	chrome.exe	724	True	False	True	False	2019-07-31 12:44:26+00:00
+0x84b1c030	WINWORD.EXE	3544	True	False	True	True	
+0x84f04030	conhost.exe	2876	True	False	True	True	
+0x7d0a4030	TPAutoConnSvc.	2012	False	True	False	False	
+0x7d0a8030	chrome.exe	724	False	True	False	False	2019-07-31 12:44:26+00:00
+0x849940f8	whoami.exe	3100	True	False	False	False	2019-07-31 13:39:27+00:00
+0x7d4b8030	dwm.exe	1176	False	True	False	False	
+0x7eb048f0	dllhost.exe	2652	False	True	False	False	2019-07-31 13:40:16+00:00
+0x7ef04030	conhost.exe	2876	False	True	False	False	
+0x7f5940f8	whoami.exe	3100	False	True	False	False	2019-07-31 13:39:27+00:00
+0x853048f0	dllhost.exe	2652	False	False	True	False	2019-07-31 13:40:16+00:00
+0x86a7cd00	svchost.exe	876	True	False	True	True	
+0x7d27cd00	svchost.exe	876	False	True	False	False	
+0x86abd510	svchost.exe	948	True	False	True	True	
+0x7d2bd510	svchost.exe	948	False	True	False	False	
+0x86c0ed18	VGAuthService.	1572	True	False	True	True	
+0x7d00ed18	VGAuthService.	1572	False	True	False	False	
+0x86ae5728	svchost.exe	1108	True	False	True	True	
+0x7d2e5728	svchost.exe	1108	False	True	False	False	
+0x7d479d40	winlogon.exe	468	False	True	False	False	
+0x7f1c5d40	tior.exe	4012	False	True	False	False	2019-07-31 13:45:03+00:00
+0x7f31c030	WINWORD.EXE	3544	False	True	False	False	
+0x84dc5d40	tior.exe	4012	False	False	True	False	2019-07-31 13:45:03+00:00
+0x84aeebf8	cscript.exe	2728	True	False	True	True	
+0x7f2eebf8	cscript.exe	2728	False	True	False	False	
+0x85011338	SearchProtocol	4080	False	False	True	False	2019-07-31 13:41:20+00:00
+0x86dcbd40	whoami.exe	2072	True	False	True	False	2019-07-31 13:39:28+00:00
+0x84dc3d40	rfhyMVOQxfc.ex	1808	True	False	True	True	
+0x86879d40	winlogon.exe	468	True	False	True	True	
+0x84964d40	wmpnetwk.exe	2408	True	False	True	True	
+0x84c84d40	NETSTAT.EXE	1716	True	False	False	False	2019-07-31 12:51:27+00:00
+0x84dbcd40	reg.exe	3300	True	False	False	False	2019-07-31 12:52:35+00:00
+0x86d94d40	whoami.exe	3432	True	False	False	False	2019-07-31 13:38:21+00:00
+0x7d194d40	whoami.exe	3432	False	True	False	False	2019-07-31 13:38:21+00:00
+0x86cac748	svchost.exe	1960	True	False	True	True	
+0x7d0ac748	svchost.exe	1960	False	True	False	False	
+0x7ef59158	dllhost.exe	3412	False	True	False	False	2019-07-31 13:45:46+00:00
+0x84f59158	dllhost.exe	3412	False	False	True	False	2019-07-31 13:45:46+00:00
+0x868d7960	lsm.exe	528	True	False	True	True	
+0x7d4d7960	lsm.exe	528	False	True	False	False	
+0x86ca1030	FTK Imager.exe	2108	True	False	True	True	
+0x7d0a1030	FTK Imager.exe	2108	False	True	False	False	
+0x84b75030	chrome.exe	1064	False	False	True	False	2019-07-31 12:44:26+00:00
+0x84ff0778	NETSTAT.EXE	3928	True	False	False	False	2019-07-31 12:51:27+00:00
+0x86b6a378	spoolsv.exe	1348	True	False	True	True	
+0x86b0bb78	svchost.exe	1240	True	False	True	True	
+0x7d30bb78	svchost.exe	1240	False	True	False	False	
+0x7d36a378	spoolsv.exe	1348	False	True	False	False	
+0x7eff0778	NETSTAT.EXE	3928	False	True	False	False	2019-07-31 12:51:27+00:00
+0x868d6b80	lsass.exe	520	True	False	True	True	
+0x7d4d6b80	lsass.exe	520	False	True	False	False	
+0x84c53030	chrome.exe	2804	False	False	True	False	2019-07-31 12:44:26+00:00
+0x86bd1988	WmiPrvSE.exe	332	True	False	True	True	
+0x7d3d1988	WmiPrvSE.exe	332	False	True	False	False	
+0x8690e190	svchost.exe	636	True	False	True	True	
+0x86ca1790	svchost.exe	1916	True	False	True	True	
+0x7d0a1790	svchost.exe	1916	False	True	False	False	
+0x7d50e190	svchost.exe	636	False	True	False	False	
+0x7f557030	notepad.exe	2592	False	True	False	False	2019-07-31 13:39:29+00:00
+0x84a835a8	whoami.exe	2100	True	False	False	False	2019-07-31 13:40:09+00:00
+0x7f2835a8	whoami.exe	2100	False	True	False	False	2019-07-31 13:40:09+00:00
+0x7f0399b0	conhost.exe	1860	False	True	False	False	2019-07-31 13:45:03+00:00
+0x84c399b0	conhost.exe	1860	False	False	True	False	2019-07-31 13:45:03+00:00
+0x84d9a5b8	recorder.exe	2856	True	False	True	False	2019-07-31 12:34:49+00:00
+0x84cd81b8	reg.exe	3136	True	False	False	False	2019-07-31 12:51:43+00:00
+0x7f0d81b8	reg.exe	3136	False	True	False	False	2019-07-31 12:51:43+00:00
+0x7f19a5b8	recorder.exe	2856	False	True	False	False	2019-07-31 12:34:49+00:00
+0x84d8c5c0	dllhost.exe	3728	False	False	True	False	2019-07-31 12:46:09+00:00
+0x7eee7bc8	chrome.exe	4076	False	True	False	False	2019-07-31 12:44:26+00:00
+0x84ee7bc8	chrome.exe	4076	False	False	True	False	2019-07-31 12:44:26+00:00
+0x84a787d0	vmtoolsd.exe	2500	True	False	True	True	
+0x7f2787d0	vmtoolsd.exe	2500	False	True	False	False	
+0x7f2f43d0	conhost.exe	3848	False	True	False	False	2019-07-31 13:44:41+00:00
+0x84af43d0	conhost.exe	3848	False	False	True	False	2019-07-31 13:44:41+00:00
+0x7f548030	OUTLOOK.EXE	3476	False	True	False	False	
+0x84d165e8	rfhyMVOQxfc.ex	1292	True	False	False	False	2019-07-31 13:45:12+00:00
+0x7f1165e8	rfhyMVOQxfc.ex	1292	False	True	False	False	2019-07-31 13:45:12+00:00
+0x86e1a9f0	whoami.exe	1880	True	False	False	False	2019-07-31 13:40:09+00:00
+0x7ce1a9f0	whoami.exe	1880	False	True	False	False	2019-07-31 13:40:09+00:00
+0x849b25f0	cmd.exe	2284	True	False	False	False	2019-07-31 12:51:27+00:00
+0x84b5a030	msdtc.exe	1632	True	False	True	True	
+0x84a46030	systeminfo.exe	2472	True	False	True	False	2019-07-31 12:51:38+00:00
+0x84aca030	reg.exe	3360	True	False	False	False	2019-07-31 12:51:38+00:00
+0x7d246030	svchost.exe	780	False	True	False	False	
+0x7e04e030	svchost.exe	728	False	True	False	False	
+0x867f55f8	csrss.exe	420	True	False	True	False	
+0x7f246030	systeminfo.exe	2472	False	True	False	False	2019-07-31 12:51:38+00:00
+0x7f2ca030	reg.exe	3360	False	True	False	False	2019-07-31 12:51:38+00:00
+0x7f35a030	msdtc.exe	1632	False	True	False	False	

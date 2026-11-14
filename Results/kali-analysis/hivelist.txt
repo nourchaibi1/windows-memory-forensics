@@ -1,0 +1,17 @@
+Volatility 3 Framework 2.28.3
+
+Offset	FileFullPath	File output
+
+0x820ee9c8	\??\C:\System Volume Information\Syscache.hve	Disabled
+0x89810198		Disabled
+0x8981c008	\REGISTRY\MACHINE\SYSTEM	Disabled
+0x898459c8	\REGISTRY\MACHINE\HARDWARE	Disabled
+0x898ca5c0	\SystemRoot\System32\Config\DEFAULT	Disabled
+0x8a6579c8	\SystemRoot\System32\Config\SAM	Disabled
+0x8a6f89c8	\??\C:\Windows\ServiceProfiles\NetworkService\NTUSER.DAT	Disabled
+0x8a77e008	\??\C:\Windows\ServiceProfiles\LocalService\NTUSER.DAT	Disabled
+0x8f091900	\Device\HarddiskVolume1\Boot\BCD	Disabled
+0x8f100098	\SystemRoot\System32\Config\SOFTWARE	Disabled
+0x95281008	\??\C:\Users\johnoc\AppData\Local\Microsoft\Windows\UsrClass.dat	Disabled
+0x95289008	\??\C:\Users\johnoc\ntuser.dat	Disabled
+0xaff9a2c8	\SystemRoot\System32\Config\SECURITY	Disabled
