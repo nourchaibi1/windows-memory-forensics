@@ -1,4 +1,4 @@
-# Windows Disk Forensics — Part 2
+# Windows Disk Forensics: Part 2
 
 [← Back to Part 1: memory forensics](Windows_Memory_Forensics_Walkthrough.md) · [Project README](../README.md)
 
@@ -72,7 +72,7 @@ Select-String -Path .\Mft.csv -Pattern 'invoice\.zip|invoice\.docm|invoice\.pdf|
 | `RGoEsDNcZhEnl.exe` | 53046 | 406,016 bytes | 13:38:22.5506241; aligns with a Part 1 recovered process. |
 | `bVwHCYX.exe` | 53112 | 73,802 bytes | 13:38:22.9250265; aligns with Part 1 process and network findings. |
 | `tior.exe` | 57931 | 91,648 bytes | 13:38:23.1590280; name/time align with a Part 1 recovered process. |
-| `rad41020.tmp` (directory) | 53056 | — | 13:45:17.7000138; parent directory of `rfhyMVOQxfc.exe`. |
+| `rad41020.tmp` (directory) | 53056 |  | 13:45:17.7000138; parent directory of `rfhyMVOQxfc.exe`. |
 | `rfhyMVOQxfc.exe` | 53058 | 73,802 bytes | 13:45:17.7000138; aligns with Part 1 PID 1808. |
 | `tmpA76F.tmp` (deleted) | 17539 | 87,136 bytes | 13:58:05.6107024, after the 13:45:40 memory capture; attribution is unknown. |
 

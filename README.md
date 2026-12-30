@@ -6,12 +6,12 @@ A screenshot-led investigation of a Windows 7 SP1 x86 compromise using Volatilit
 
 The investigation follows the Order of Volatility principle:
 
-- **Part 1 — Memory Forensics:** RAM was analyzed first because it contains volatile evidence, including running processes, active network connections, and in-memory malware artifacts.
-- **Part 2 — Disk Forensics:** The disk image was analyzed next to investigate non-volatile evidence, including filesystem metadata, event logs, execution artifacts, and persistence mechanisms.
+- **Part 1: Memory Forensics:** RAM was analyzed first because it contains volatile evidence, including running processes, active network connections, and in-memory malware artifacts.
+- **Part 2: Disk Forensics:** The disk image was analyzed next to investigate non-volatile evidence, including filesystem metadata, event logs, execution artifacts, and persistence mechanisms.
 
 Correlating both evidence sources helps reconstruct the attack timeline and validate forensic findings.
 
-## Part 1 — Memory Forensics
+## Part 1: Memory Forensics
 
 **Status: complete**
 
@@ -21,7 +21,7 @@ Correlating both evidence sources helps reconstruct the attack timeline and vali
 
 [Open the Part 1 memory walkthrough](docs/Windows_Memory_Forensics_Walkthrough.md)
 
-## Part 2 — Disk Forensics
+## Part 2: Disk Forensics
 
 **Status: in progress**
 
