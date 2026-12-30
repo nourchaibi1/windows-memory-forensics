@@ -2,6 +2,15 @@
 
 A screenshot-led investigation of a Windows 7 SP1 x86 compromise using Volatility 3 and disk forensics. The work is documented in two parts.
 
+## Investigation Methodology
+
+The investigation follows the Order of Volatility principle:
+
+- **Part 1 — Memory Forensics:** RAM was analyzed first because it contains volatile evidence, including running processes, active network connections, and in-memory malware artifacts.
+- **Part 2 — Disk Forensics:** The disk image was analyzed next to investigate non-volatile evidence, including filesystem metadata, event logs, execution artifacts, and persistence mechanisms.
+
+Correlating both evidence sources helps reconstruct the attack timeline and validate forensic findings.
+
 ## Part 1 — Memory Forensics
 
 **Status: complete**
